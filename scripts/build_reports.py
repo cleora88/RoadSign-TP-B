@@ -92,9 +92,6 @@ def header(canvas, doc):
     canvas.setFillColor(colors.HexColor('#65304A'))
     canvas.drawString(45, 41, 'Dépôt du groupe TP B   /   github.com/cleora88/RoadSign-TP-B')
     canvas.linkURL('https://github.com/cleora88/RoadSign-TP-B',(45,39,275,49),relative=0)
-    if doc.page == 1:
-        canvas.drawRightString(w-45, 41, 'Source du code, des modèles et des mesures : RoadSign (lien)')
-        canvas.linkURL('https://github.com/cleora88/RoadSign-TP-A',(w-264,39,w-45,49),relative=0)
     canvas.drawString(45, 27, 'Zouhair Eouichak | Malak Bartal | Aymane El Youssi | TP B | UIR')
     canvas.drawRightString(w-45, 27, f'{doc.page}')
     canvas.restoreState()

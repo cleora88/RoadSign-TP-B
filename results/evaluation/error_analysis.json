@@ -1,0 +1,52 @@
+{
+  "causes": {
+    "FN_wrong_type": 2,
+    "FP_wrong_type_or_duplicate": 2,
+    "FP_background": 13,
+    "FN_below_threshold": 20,
+    "FN_missed_sign": 6,
+    "FN_inaccurate_localization": 2
+  },
+  "examples": [
+    {
+      "index": 55,
+      "image": "00655.ppm",
+      "causes": [
+        "background",
+        "below_threshold"
+      ],
+      "errors": 3,
+      "figure": "output/figures/error_00655.png"
+    },
+    {
+      "index": 24,
+      "image": "00624.ppm",
+      "causes": [
+        "wrong_type",
+        "wrong_type_or_duplicate"
+      ],
+      "errors": 2,
+      "figure": "output/figures/error_00624.png"
+    },
+    {
+      "index": 176,
+      "image": "00776.ppm",
+      "causes": [
+        "below_threshold",
+        "missed_sign"
+      ],
+      "errors": 2,
+      "figure": "output/figures/error_00776.png"
+    },
+    {
+      "index": 68,
+      "image": "00668.ppm",
+      "causes": [
+        "inaccurate_localization"
+      ],
+      "errors": 1,
+      "figure": "output/figures/error_00668.png"
+    }
+  ],
+  "method": "Post-evaluation descriptive taxonomy at frozen business thresholds; cyan=ground truth, green=prediction. No model changes."
+}

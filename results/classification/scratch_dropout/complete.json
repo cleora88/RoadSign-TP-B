@@ -1,0 +1,13 @@
+{
+  "name": "scratch_dropout",
+  "kind": "scratch",
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "dropout": 0.0,
+  "epochs": 30,
+  "seconds": 72.99783289991319,
+  "best_validation_macro_f1": 0.9569817788431331,
+  "parameters": 361291,
+  "checkpoint_bytes": 1453837,
+  "seed": 2026
+}

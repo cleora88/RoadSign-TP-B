@@ -1,0 +1,40 @@
+{
+  "image_size": [
+    1360,
+    800
+  ],
+  "signs": [
+    {
+      "box_xyxy": [
+        1052.1453857421875,
+        204.4969940185547,
+        1154.8760986328125,
+        299.9363708496094
+      ],
+      "class_id": 13,
+      "class_name": "give way",
+      "score": 0.8957626223564148,
+      "detector_score": 0.8957626223564148,
+      "classifier_score": 1.0
+    },
+    {
+      "box_xyxy": [
+        1069.0865478515625,
+        295.7676086425781,
+        1143.68798828125,
+        368.4581298828125
+      ],
+      "class_id": 40,
+      "class_name": "roundabout",
+      "score": 0.8662439467033423,
+      "detector_score": 0.8662442564964294,
+      "classifier_score": 0.9999996423721313
+    }
+  ],
+  "sign_count": 2,
+  "inference_ms": 21.523999999999432,
+  "detector": "yolo",
+  "classifier": "scratch_base",
+  "coordinate_convention": "xyxy exclusive upper bounds",
+  "image": "data/raw/FullIJCNN2013/00083.ppm"
+}

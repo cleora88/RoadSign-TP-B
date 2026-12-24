@@ -1,0 +1,10 @@
+{
+  "family": "two-stage",
+  "architecture": "Faster R-CNN MobileNetV3 Large FPN",
+  "epochs": 40,
+  "seconds": 394.2380993999541,
+  "seed": 2026,
+  "selection": "maximum validation mAP50:95 with NMS 0.5",
+  "parameters": 18930229,
+  "checkpoint_bytes": 76006113
+}

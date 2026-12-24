@@ -1,0 +1,13 @@
+{
+  "name": "scratch_sgd",
+  "kind": "scratch",
+  "optimizer": "sgd",
+  "lr": 0.001,
+  "dropout": 0.3,
+  "epochs": 30,
+  "seconds": 73.32821320008952,
+  "best_validation_macro_f1": 0.7142847085257743,
+  "parameters": 361291,
+  "checkpoint_bytes": 1453837,
+  "seed": 2026
+}

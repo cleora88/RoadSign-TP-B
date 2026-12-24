@@ -1,0 +1,13 @@
+{
+  "name": "scratch_base",
+  "kind": "scratch",
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "dropout": 0.3,
+  "epochs": 30,
+  "seconds": 74.15077439998277,
+  "best_validation_macro_f1": 0.9741696251141654,
+  "parameters": 361291,
+  "checkpoint_bytes": 1453837,
+  "seed": 2026
+}

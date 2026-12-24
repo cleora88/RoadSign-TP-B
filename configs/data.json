@@ -1,0 +1,8 @@
+{
+  "seed": 2026,
+  "validation_group_fraction": 0.2,
+  "gtsdb_block_size": 20,
+  "near_duplicate_dhash_max_distance": 6,
+  "near_duplicate_max_luminance_difference": 12,
+  "test_use": "one final reported evaluation after model and threshold freeze"
+}

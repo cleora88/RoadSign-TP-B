@@ -1,0 +1,6 @@
+{
+  "name": "scratch_base",
+  "validation_macro_f1": 0.9741696251141654,
+  "criterion": "maximum validation macro F1",
+  "epochs": 30
+}

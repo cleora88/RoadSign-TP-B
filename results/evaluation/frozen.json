@@ -1,0 +1,47 @@
+{
+  "recommended_classifier": "scratch_base",
+  "recommended_detector": "yolo",
+  "scratch_comparison": "scratch_base",
+  "detectors": {
+    "yolo": {
+      "nms": 0.3,
+      "confidence": 0.25,
+      "pipeline_confidence": 0.4
+    },
+    "faster": {
+      "nms": 0.3,
+      "confidence": 0.6,
+      "pipeline_confidence": 0.4
+    }
+  },
+  "seed": 2026,
+  "classifier_size": 64,
+  "detector_max_side": 640,
+  "selection": "Classifier: maximum validation macro F1; detector: maximum validation 43-class pipeline AP50. Thresholds: validation F1.",
+  "targets": {
+    "classification_macro_f1": 0.9,
+    "localization_ap50": 0.8,
+    "localization_recall": 0.8,
+    "pipeline_latency_ms": 50,
+    "combined_weights_mb": 50
+  },
+  "sha256": {
+    "data/manifests/gtsdb.json": "3d715af8cfac811e36e39ae71556bf8a599b19a4547f79f92636b6b821cb638d",
+    "data/manifests/gtsrb.json": "755023128a39c4be2e3ea4db61277c2427c7e3257644a25f389e7088187caac7",
+    "results/classification/scratch_base/best.pt": "dcb600223ae7303cab03ef4f71c9b605a5b691e878d86dc9b3a23f4e95dd32e1",
+    "results/classification/mobilenet/best.pt": "a2feaa85595a3831188882ea68dff542b6026f7e1e1d3808683ff82126bf8ba9",
+    "results/detection/yolo/weights/best.pt": "dd76bc2e123d8b886a6afc5f2258c91a9306a62fd57e668b23f49845ba32fe3a",
+    "results/detection/faster/best.pt": "0a0feaaba74e31a905bf5c0551c731030b33bf83461ebd3b075bcb8a59085b4e",
+    "src/roadsign/baseline.py": "ee32715d2cfc8a531146974df897b8519c86477f6931aab868fa1acb01975d85",
+    "src/roadsign/boxes.py": "ced982307e771bfb7c05e640abd440876a3eb50062961570e6451e15b87794c5",
+    "src/roadsign/classifiers.py": "2547e1ed4266975ec37fd6a0ac32a0200813ad077ff7a2e5899f48cdb5b289d6",
+    "src/roadsign/common.py": "f68fb5ea5c0981fc0f040f1608ccbbdd49463af87b089eafdeb2b5e5ec84f6b8",
+    "src/roadsign/detectors.py": "ebba79f0487d6826c0700d48c6a45a97ddcdbb3f06047b214dbe9a6ae3340d72",
+    "src/roadsign/metrics.py": "c5490b275ba2e0f30321b57b6b504c7e16084af3e579e5e6d5b783f8e4a8c0cf",
+    "src/roadsign/system.py": "908e0d9c4314c7e9fdaa651606fde437b9c30da18489a1204ca0e54a76139bf2",
+    "src/roadsign/__init__.py": "0b8cbe904944292e24fa9a9009d460217f2903220fe2acc112506cc75650037f",
+    "scripts/evaluate.py": "8e7d5deaac394fabe771831a7b3c0aec07f506d1df10280b0ee8903dbef5b5f5",
+    "configs/data.json": "9cdc23cd8c23214f87691632ec9d4561143f869e01f2142e3cbdf4ac31474f1a",
+    "requirements-lock.txt": "499c3d4f8e4561c86ac3a7c96a50a6a4f65d68407ad8faf12360b3e7dd44d3f9"
+  }
+}

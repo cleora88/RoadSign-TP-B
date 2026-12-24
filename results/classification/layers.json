@@ -1,0 +1,104 @@
+[
+  {
+    "layer": "Conv 3->32, k3 s1 p1, no bias",
+    "shape": [
+      32,
+      64,
+      64
+    ],
+    "parameters": 864
+  },
+  {
+    "layer": "BatchNorm + ReLU",
+    "shape": [
+      32,
+      64,
+      64
+    ],
+    "parameters": 64
+  },
+  {
+    "layer": "MaxPool k2 s2",
+    "shape": [
+      32,
+      32,
+      32
+    ],
+    "parameters": 0
+  },
+  {
+    "layer": "Conv 32->64, k3 s1 p1, no bias",
+    "shape": [
+      64,
+      32,
+      32
+    ],
+    "parameters": 18432
+  },
+  {
+    "layer": "BatchNorm + ReLU",
+    "shape": [
+      64,
+      32,
+      32
+    ],
+    "parameters": 128
+  },
+  {
+    "layer": "MaxPool k2 s2",
+    "shape": [
+      64,
+      16,
+      16
+    ],
+    "parameters": 0
+  },
+  {
+    "layer": "Conv 64->128, k3 s1 p1, no bias",
+    "shape": [
+      128,
+      16,
+      16
+    ],
+    "parameters": 73728
+  },
+  {
+    "layer": "BatchNorm + ReLU",
+    "shape": [
+      128,
+      16,
+      16
+    ],
+    "parameters": 256
+  },
+  {
+    "layer": "MaxPool k2 s2",
+    "shape": [
+      128,
+      8,
+      8
+    ],
+    "parameters": 0
+  },
+  {
+    "layer": "AdaptiveAvgPool 4x4 + flatten",
+    "shape": [
+      2048
+    ],
+    "parameters": 0
+  },
+  {
+    "layer": "Linear + ReLU + Dropout",
+    "shape": [
+      128
+    ],
+    "parameters": 262272
+  },
+  {
+    "layer": "Linear logits",
+    "shape": [
+      43
+    ],
+    "parameters": 5547
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "family": "one-stage",
+  "architecture": "YOLOv8n",
+  "epochs": 40,
+  "seconds": 246.662244200008,
+  "seed": 2026,
+  "selection": "Ultralytics best validation fitness checkpoint",
+  "parameters": 3138003,
+  "checkpoint_bytes": 6484522,
+  "parameter_count_source": "Loaded trained best checkpoint, before inference fusion"
+}

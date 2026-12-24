@@ -1,0 +1,27 @@
+{
+  "image_size": [
+    1360,
+    800
+  ],
+  "signs": [
+    {
+      "box_xyxy": [
+        828.3794555664062,
+        380.21832275390625,
+        881.6298828125,
+        433.7105712890625
+      ],
+      "class_id": 9,
+      "class_name": "no overtaking",
+      "score": 0.9139650288048529,
+      "detector_score": 0.9139895439147949,
+      "classifier_score": 0.9999731779098511
+    }
+  ],
+  "sign_count": 1,
+  "inference_ms": 478.2298000063747,
+  "detector": "yolo",
+  "classifier": "scratch_base",
+  "coordinate_convention": "xyxy exclusive upper bounds",
+  "image": "00080.ppm"
+}

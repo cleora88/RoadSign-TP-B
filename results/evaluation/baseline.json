@@ -1,0 +1,35 @@
+{
+  "method": "fixed HSV segmentation + morphology + contour geometry + custom NMS",
+  "split": "validation",
+  "learning": false,
+  "images": 100,
+  "ap": {
+    "map": 0.07960477471351624,
+    "map_50": 0.13197188079357147,
+    "map_75": 0.09820695221424103,
+    "map_small": 0.021143106743693352,
+    "map_medium": 0.13083305954933167,
+    "map_large": 0.3175247609615326,
+    "mar_1": 0.13354839384555817,
+    "mar_10": 0.2754838764667511,
+    "mar_100": 0.2916128933429718,
+    "mar_small": 0.14318181574344635,
+    "mar_medium": 0.3438095152378082,
+    "mar_large": 0.46666666865348816,
+    "map_per_class": 0.07960477471351624,
+    "mar_100_per_class": 0.2916128933429718,
+    "classes": 0
+  },
+  "fixed": {
+    "tp": 71,
+    "fp": 890,
+    "fn": 84,
+    "precision": 0.07388137356919876,
+    "recall": 0.45806451612903226,
+    "f1": 0.12724014336917566,
+    "confidence": 0.25,
+    "iou": 0.5
+  },
+  "mean_cpu_ms": 18.536970994900912,
+  "thresholds_source": "src/roadsign/baseline.py"
+}

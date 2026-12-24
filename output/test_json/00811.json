@@ -1,0 +1,17 @@
+{
+  "image": "00811.ppm",
+  "signs": [
+    {
+      "box_xyxy": [
+        701.1535034179688,
+        356.000732421875,
+        739.5396728515625,
+        392.0125732421875
+      ],
+      "class_id": 11,
+      "class_name": "priority at next intersection",
+      "score": 0.9247782230377197
+    }
+  ],
+  "sign_count": 1
+}

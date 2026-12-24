@@ -1,0 +1,13 @@
+{
+  "name": "mobilenet",
+  "kind": "mobilenet",
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "dropout": 0.2,
+  "epochs": 30,
+  "seconds": 89.36110159999225,
+  "best_validation_macro_f1": 0.9096465671197747,
+  "parameters": 1561931,
+  "checkpoint_bytes": 6370921,
+  "seed": 2026
+}

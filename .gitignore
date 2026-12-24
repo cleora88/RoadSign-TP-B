@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ultralytics/
+*.pyc
+data/archives/
+data/raw/
+data/yolo/
+tmp/
+output/meeting/
+output/demo_run/
+*.zip

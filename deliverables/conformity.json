@@ -1,0 +1,68 @@
+[
+  [
+    "EF1",
+    "Audit, conversion, groupes, fichiers rejouables",
+    "Atteint",
+    "data/manifests; data-audit.md"
+  ],
+  [
+    "EF2",
+    "CNN z\u00e9ro / MobileNet; 43 classes, m\u00e9triques",
+    "Atteint",
+    "classification/*; matrices et CSV"
+  ],
+  [
+    "EF3",
+    "YOLO et Faster R-CNN entra\u00een\u00e9s 40 \u00e9poques",
+    "Atteint",
+    "detection/*; final_report.json"
+  ],
+  [
+    "EF4",
+    "300/300 JSON avec liste de panneaux et nombre par image",
+    "Atteint",
+    "output/test_json (300 fichiers)"
+  ],
+  [
+    "EF5",
+    "Commande image + annotation + JSON",
+    "Atteint",
+    "scripts/demo.py; output/demo"
+  ],
+  [
+    "ENF1",
+    "F1=0.964 (>=.90); AP50 localisation=0.961 (>=.80); R=0.934 (>=.80)",
+    "Atteint",
+    "final_report.json"
+  ],
+  [
+    "ENF2",
+    "Pipeline 11.28 ms (<=50), GPU portable",
+    "Atteint local",
+    "benchmark.json; embarqu\u00e9 non mesur\u00e9"
+  ],
+  [
+    "ENF3",
+    "7.94 Mo combin\u00e9s (<=50)",
+    "Atteint",
+    "checkpoints; complete.json"
+  ],
+  [
+    "ENF4",
+    "Taille et lumi\u00e8re sur test. Validation : 5 conditions, 100 sc\u00e8nes chacune. Rappel de 0,658 \u00e0 0,897.",
+    "Atteint (\u00e9tude)",
+    "p. 8-9 et robustness_validation.json"
+  ],
+  [
+    "ENF5",
+    "Test r\u00e9serv\u00e9, choix gel\u00e9s, pr\u00e9dictions stock\u00e9es",
+    "Atteint protocole",
+    "frozen.json + FINAL_TEST.lock; groupes heuristiques"
+  ],
+  [
+    "ENF6",
+    "Code, versions, graines, splits, poids",
+    "Atteint",
+    "README; lock; poids; scripts"
+  ]
+]

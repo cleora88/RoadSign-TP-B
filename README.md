@@ -7,8 +7,6 @@
 
 ![Deux panneaux localisés et reconnus par RoadSign](output/robustness/annotated.png)
 
-Édition TP B fondée sur [RoadSign TP A](https://github.com/cleora88/RoadSign-TP-A). Le code, les modèles et les mesures proviennent de ce projet. Les documents présentent une nouvelle lecture de ces résultats.
-
 ## Livrables
 
 Le dossier `deliverables/` contient le rapport technique (10 pages), la note de cadrage (2 pages), le dossier de conception (4 pages) et la présentation PowerPoint (15 diapositives avec notes orales).
@@ -82,3 +80,7 @@ Depuis la racine avec l’environnement installé, lancer la scène à deux pann
 Lire output/meeting/annotated.png et output/meeting/result.json. Les classes attendues sont 13 et 40.
 
 Après restauration des données GTSDB, exécuter avec le même interpréteur `scripts/robustness.py`. Le fichier results/evaluation/robustness_validation.json contient les prédictions par scène dans l’ordre de files et les métriques agrégées. Chaque transformation PIL part de l’original. Le test officiel reste réservé.
+
+## Source technique
+
+Le groupe TP B présente une analyse du code, des modèles et des mesures issus du [projet RoadSign original](https://github.com/cleora88/RoadSign-TP-A).

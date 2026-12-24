@@ -1,6 +1,6 @@
 # RoadSign - Détection et reconnaissance des panneaux
 
-**Équipe : Zouhair Eouichak, Malak Bartal, Aymane Elyoussi**  
+**Équipe : Zouhair Eouichak, Malak Bartal, Aymane El Youssi**  
 **Groupe : TP B - UIR - Année 2026-2027**
 
 [Rapport technique](deliverables/RoadSign_Rapport_Technique.pdf) · [Soutenance](deliverables/RoadSign_Soutenance.pptx) · [Dossier de conception](deliverables/RoadSign_Dossier_de_Conception.pdf) · [Note de cadrage](deliverables/RoadSign_Note_de_Cadrage.pdf)

@@ -114,7 +114,7 @@ def main():
         digest = hashlib.file_digest(stream, 'sha256').hexdigest()
     result = {'file': destination.name, 'bytes': destination.stat().st_size, 'sha256': digest,
               'entries': len(files), 'integrity': 'ZIP CRC and frozen artifact hashes passed',
-              'team': ['Zouhair Eouichak', 'Malak Bartal', 'Aymane Elyoussi'],
+              'team': ['Zouhair Eouichak', 'Malak Bartal', 'Aymane El Youssi'],
               'contents': '3 reports, 1 PowerPoint, source/tests/configuration, trained weights, required evaluation evidence and demo',
               'exclusions': 'Internal notes, agent instructions, logs, caches, temporary previews, virtual environment, full datasets, redundant prediction caches and last checkpoints'}
     (destination.parent/'package_manifest.json').write_text(json.dumps(result, indent=2))

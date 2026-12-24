@@ -95,7 +95,7 @@ def header(canvas, doc):
     if doc.page == 1:
         canvas.drawRightString(w-45, 41, 'Source du code, des modèles et des mesures : RoadSign (lien)')
         canvas.linkURL('https://github.com/cleora88/RoadSign-TP-A',(w-264,39,w-45,49),relative=0)
-    canvas.drawString(45, 27, 'Zouhair Eouichak | Malak Bartal | Aymane Elyoussi | TP B | UIR')
+    canvas.drawString(45, 27, 'Zouhair Eouichak | Malak Bartal | Aymane El Youssi | TP B | UIR')
     canvas.drawRightString(w-45, 27, f'{doc.page}')
     canvas.restoreState()
 
@@ -109,7 +109,7 @@ def document(filename, pages):
     path = OUT/filename
     SimpleDocTemplate(str(path), pagesize=A4, leftMargin=45, rightMargin=45,
                       topMargin=91, bottomMargin=45, title=filename.removesuffix('.pdf'),
-                      author='Zouhair Eouichak, Malak Bartal, Aymane Elyoussi').build(story, onFirstPage=header, onLaterPages=header)
+                      author='Zouhair Eouichak, Malak Bartal, Aymane El Youssi').build(story, onFirstPage=header, onLaterPages=header)
     count = len(PdfReader(path).pages)
     if count != len(pages):
         raise RuntimeError(f'{filename}: expected {len(pages)} pages, got {count}; repair layout')
@@ -165,7 +165,7 @@ def main():
     pages = []
     pages.append([
         p('RoadSign  /  Quel modèle pour le prototype ?', 'Heading'),
-        p('Projet d’ingénierie | Université Internationale de Rabat<br/><b>Zouhair Eouichak | Malak Bartal | Aymane Elyoussi - TP B</b><br/>Pr. Najlae Boulajoul | Année 2026-2027'),
+        p('Projet d’ingénierie | Université Internationale de Rabat<br/><b>Zouhair Eouichak | Malak Bartal | Aymane El Youssi - TP B</b><br/>Pr. Najlae Boulajoul | Année 2026-2027'),
         p('Décision proposée', 'Subheading'),
         p(f"Nous recommandons <b>YOLOv8n et SignCNN</b> pour le prototype. Sur les 361 panneaux du test, la chaîne en localise et reconnaît 331. Elle produit 15 fausses alertes et manque 30 panneaux. Le fichier JSON indique la position, le type et le score de chaque détection."),
         table(['Indicateur mesuré', 'Valeur'], [
@@ -279,7 +279,7 @@ def main():
     ])
     document('RoadSign_Rapport_Technique.pdf', pages)
     document('RoadSign_Note_de_Cadrage.pdf', [
-        [p('Note de cadrage  /  RoadSign', 'Heading'), p('Zouhair Eouichak | Malak Bartal | Aymane Elyoussi | TP B | UIR<br/>Sujet C - Client : équipementier ADAS'),
+        [p('Note de cadrage  /  RoadSign', 'Heading'), p('Zouhair Eouichak | Malak Bartal | Aymane El Youssi | TP B | UIR<br/>Sujet C - Client : équipementier ADAS'),
          p('Ce que doit recevoir le client', 'Subheading'), p('Le client doit pouvoir relier chaque panneau de la scène à une position et à une classe. Une erreur de type reste un échec, même si la boîte est bien placée. Le protocole distingue donc la localisation seule de la reconnaissance complète et mesure le délai de réponse par image.'),
          p('Données et audit initial', 'Subheading'), table(['Jeu', 'Rôle', 'Train / validation / test'], [['GTSDB', 'Scènes et boîtes', '500 / 100 / 300'], ['GTSRB', 'Vignettes, 43 classes', '31 379 / 7 830 / 12 630']], [80, 180, 240]),
          p('Analyse d’entraînement : 851 boîtes GTSDB après suppression d’un doublon documenté, 94 scènes vides conservées, 299 objets de petit côté <32 px. GTSRB conserve 39 209 vignettes; déséquilibre entre classes. Les chiffres proviennent de l’audit reproductible, sans utilisation des labels du test pour décider.'),
@@ -289,11 +289,11 @@ def main():
          p('Graine 2026. GTSRB : séparation par piste et fusion des doublons exacts. GTSDB : blocs de 20 et fusion par similarité des scènes. Manifeste sauvegardé; chevauchement de groupes et de pixels exacts nul. La validation seule choisit modèles et seuils. Après gel des empreintes, une seule évaluation rapportée utilise les tests officiels. La validation GTSDB contient 30 types; le module de localisation utilise une classe panneau.'),
          table(['Risque', 'Réponse et limite'], [['Petits panneaux / peu de scènes', 'Transfert COCO, comparaison des familles, mesures par taille.'], ['Fuite par scènes ou pistes proches', 'Groupes, hashes, inspection; heuristique non exhaustive.'], ['Surapprentissage / classes rares', 'Expériences contrôlées, dropout, F1 macro et métriques par classe.'], ['Vitesse et matériel', 'GPU déclaré, préchauffage, lot 1; pas de revendication embarquée.'], ['Crédits/cloud', 'Calcul local; aucun service Azure créé.']], [175, 325]),
          p('Objectifs proposés avant entraînement', 'Subheading'), p('F1 macro classification >=0,90; AP50 localisation >=0,80 et rappel >=0,80; latence pipeline <=50 ms sur GPU local; poids combinés <=50 Mo. Objectifs non validés formellement par l’enseignante.'),
-         p('Plan et responsabilités', 'Subheading'), p('S1 : données et cadrage; S2 : conception/baseline; S3 : classification; S4 : détection et intégration; S5 : test gelé et recette. Répartition proposée pour la soutenance : Zouhair Eouichak (données et classification), Malak Bartal (détection et démonstration), Aymane Elyoussi (erreurs, robustesse et conformité). Chaque étudiant doit maîtriser toute la chaîne pour les questions individuelles.'),
+         p('Plan et responsabilités', 'Subheading'), p('S1 : données et cadrage; S2 : conception/baseline; S3 : classification; S4 : détection et intégration; S5 : test gelé et recette. Répartition proposée pour la soutenance : Zouhair Eouichak (données et classification), Malak Bartal (détection et démonstration), Aymane El Youssi (erreurs, robustesse et conformité). Chaque étudiant doit maîtriser toute la chaîne pour les questions individuelles.'),
          p('Livrables', 'Subheading'), p('Note de cadrage de 2 pages, dossier de conception de 4 pages, rapport technique de 10 pages au maximum, code et poids reproductibles, et soutenance de 15 minutes avec démonstration.')]
     ])
     document('RoadSign_Dossier_de_Conception.pdf', [
-        [p('Dossier de conception  /  RoadSign', 'Heading'), p('Zouhair Eouichak | Malak Bartal | Aymane Elyoussi | TP B | UIR'),
+        [p('Dossier de conception  /  RoadSign', 'Heading'), p('Zouhair Eouichak | Malak Bartal | Aymane El Youssi | TP B | UIR'),
          p('Deux décisions pour chaque panneau', 'Subheading'), p('Le détecteur répond à la question « où se trouve le panneau ? ». Le CNN reçoit ensuite une vignette de chaque région retenue et choisit parmi 43 classes. Utiliser le même classifieur dans les deux chaînes permet de comparer les détecteurs sur les mêmes scènes.'),
          diagram(),
          p('Une classe de localisation évite de demander un apprentissage de 43 types à seulement 500 scènes et une validation sans tous les types. La reconnaissance exploite GTSRB; le changement de domaine des crops reste mesuré par l’évaluation de la chaîne complète.'),
